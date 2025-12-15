@@ -1,0 +1,23 @@
+{
+  "name": "Necromancer",
+  "description": "A dark sorcerer who raises the dead.",
+  "image": "ipfs://bafkreibiydz33wjxxgh4rl4cqet7in2ffqgetk45raqhy3xzrqy7txsaam",
+  "attributes": [
+    {
+      "trait_type": "Color",
+      "value": "Purple"
+    },
+    {
+      "trait_type": "Strength",
+      "value": "55"
+    },
+    {
+      "trait_type": "Speed",
+      "value": "65"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    }
+  ]
+}

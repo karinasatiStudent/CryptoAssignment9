@@ -1,0 +1,23 @@
+{
+  "name": "Paladin",
+  "description": "A holy knight with healing powers.",
+  "image": "ipfs://bafkreidf7wl6kyytbfhxwg6stc7oirmdxvij6qlmuubnkcluqoisknpgja",
+  "attributes": [
+    {
+      "trait_type": "Color",
+      "value": "White"
+    },
+    {
+      "trait_type": "Strength",
+      "value": "80"
+    },
+    {
+      "trait_type": "Speed",
+      "value": "55"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    }
+  ]
+}

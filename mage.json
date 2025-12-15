@@ -1,0 +1,23 @@
+{
+  "name": "Mage",
+  "description": "A master of arcane arts and elemental magic.",
+  "image": "ipfs://bafkreihherlyoq5bekkirj6lkkeprtu3pafiyi45ynxsjyzslliid7j3vu",
+  "attributes": [
+    {
+      "trait_type": "Color",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Strength",
+      "value": "40"
+    },
+    {
+      "trait_type": "Speed",
+      "value": "70"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Druid",
+  "description": "A nature guardian who commands beasts and plants.",
+  "image": "ipfs://bafkreiea6p3d6wqasashf5adur65tw7yiiohrey2agav7zyyjliq2yv7zu",
+  "attributes": [
+    {
+      "trait_type": "Color",
+      "value": "Brown"
+    },
+    {
+      "trait_type": "Strength",
+      "value": "65"
+    },
+    {
+      "trait_type": "Speed",
+      "value": "70"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

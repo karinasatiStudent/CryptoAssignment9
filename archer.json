@@ -1,0 +1,23 @@
+{
+  "name": "Archer",
+  "description": "A swift and precise ranged attacker.",
+  "image": "ipfs://bafkreiflpwp7p35wifz7xonn6kgma6awdiqgnmdli5w43dhedbajmlxe4y",
+  "attributes": [
+    {
+      "trait_type": "Color",
+      "value": "Green"
+    },
+    {
+      "trait_type": "Strength",
+      "value": "60"
+    },
+    {
+      "trait_type": "Speed",
+      "value": "85"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

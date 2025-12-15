@@ -1,0 +1,23 @@
+{
+  "name": "Engineer",
+  "description": "A tech genius who builds gadgets and machines.",
+  "image": "ipfs://bafkreibegqxirvixc4yxf4sk546a6sg62gebycwyvvmz3gqokdj6vct3ry",
+  "attributes": [
+    {
+      "trait_type": "Color",
+      "value": "Silver"
+    },
+    {
+      "trait_type": "Strength",
+      "value": "60"
+    },
+    {
+      "trait_type": "Speed",
+      "value": "75"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Monk",
+  "description": "A disciplined martial artist with spiritual powers.",
+  "image": "ipfs://bafkreiefqurryd4df7mrr6qxcn44p33ljdbzt6e7sfkwp67tmi7xcg4vki",
+  "attributes": [
+    {
+      "trait_type": "Color",
+      "value": "Yellow"
+    },
+    {
+      "trait_type": "Strength",
+      "value": "70"
+    },
+    {
+      "trait_type": "Speed",
+      "value": "80"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

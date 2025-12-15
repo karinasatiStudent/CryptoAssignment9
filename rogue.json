@@ -1,0 +1,23 @@
+{
+  "name": "Rogue",
+  "description": "A stealthy assassin who strikes from the shadows.",
+  "image": "ipfs://bafkreias4meeo6xtn3kjmfz6qwb5xcu6i3tw4yhby3n2w7rtvhjslg5xey",
+  "attributes": [
+    {
+      "trait_type": "Color",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Strength",
+      "value": "50"
+    },
+    {
+      "trait_type": "Speed",
+      "value": "95"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

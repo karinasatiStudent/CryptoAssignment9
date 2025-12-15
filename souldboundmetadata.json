@@ -1,0 +1,23 @@
+{
+  "name": "Student Visit Card: Alice Smith",
+  "description": "Soulbound visit card for Alice Smith, enrolled in Blockchain Fundamentals.",
+  "image": "ipfs://bafkreibpx75rrhonfoipwpbua527tugwydhs6svgbvbtihifjydkgcp4rm",
+  "attributes": [
+    {
+      "trait_type": "Student Name",
+      "value": "Alice Smith"
+    },
+    {
+      "trait_type": "Student ID",
+      "value": "20231234"
+    },
+    {
+      "trait_type": "Course",
+      "value": "Blockchain Fundamentals"
+    },
+    {
+      "trait_type": "Year",
+      "value": "2025"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Berserker",
+  "description": "A wild fighter with unmatched rage.",
+  "image": "ipfs://bafkreibc2yqtlkxju56y2t5pqjixbkhushvyrm4hbieeayosfxfdq2qk4e",
+  "attributes": [
+    {
+      "trait_type": "Color",
+      "value": "Orange"
+    },
+    {
+      "trait_type": "Strength",
+      "value": "95"
+    },
+    {
+      "trait_type": "Speed",
+      "value": "50"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    }
+  ]
+}

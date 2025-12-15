@@ -1,0 +1,23 @@
+{
+  "name": "Warrior",
+  "description": "A strong and brave fighter.",
+  "image": "ipfs://bafkreifwl7cjokurwdfwlhravujvw2wevfqhvwrdc3uamhqekwkjim5jh4",
+  "attributes": [
+    {
+      "trait_type": "Color",
+      "value": "Red"
+    },
+    {
+      "trait_type": "Strength",
+      "value": "90"
+    },
+    {
+      "trait_type": "Speed",
+      "value": "60"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    }
+  ]
+}
